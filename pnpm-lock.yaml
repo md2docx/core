@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@promptshield/cli':
-        specifier: ^1.2.0
-        version: 1.2.0
+        specifier: ^1.2.1
+        version: 1.2.1
     devDependencies:
       '@biomejs/biome':
         specifier: 2.4.9
@@ -1516,21 +1516,21 @@ packages:
     resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
     engines: {node: '>= 10.0.0'}
 
-  '@promptshield/cli@1.2.0':
-    resolution: {integrity: sha512-7JqOspnzO4kn0EGoYFXA/s4EvI/r4EMsegyqYrohI01pIPWMorzyUs1A3atlDgOpwx3u531AKj0zkVMGDIEqPg==}
+  '@promptshield/cli@1.2.1':
+    resolution: {integrity: sha512-dMdTnRAwCex/4mx868mPypcPegt2rKOnCab5AZivd7JEAwi+MGBTIbSSTfJmm68OkbERxLjnGeHWNW++TBpsug==}
     hasBin: true
 
-  '@promptshield/core@1.0.0':
-    resolution: {integrity: sha512-4XPnj5xpb6r7Ud7ATlYI0tkcci3fHRNhFVocJ3fXtanTQzlZ2pId5ZTH5BfB8OhmDLdT9OsGlwKfEpkTJk6kgw==}
+  '@promptshield/core@1.0.1':
+    resolution: {integrity: sha512-9mkNPbpeDVuKm/hZNS6lqAklXeeUDrS6o/aykrCT+OhqfzlvGchVh53wDPfx4/IxlB2ZsUdgWz+tDoMl/1ZW+Q==}
 
-  '@promptshield/ignore@2.0.0':
-    resolution: {integrity: sha512-MT7V+ghCmJM/naVjIIhEyiPrlbZ4WL2gFDwImomk4lFrFEMO+TWA7Ac8iSRF9Pgt5y/ppMt7htzjuDVmKXq1RA==}
+  '@promptshield/ignore@2.0.1':
+    resolution: {integrity: sha512-a+kd1cbsneiiCmR7ml/5R1cKdOEq7wj6Lb691I2C2GHpUTKOOCzOLumlqx6vbfrYj26h6ZdYrl20+7Vr1Omn5A==}
 
-  '@promptshield/sanitizer@1.0.0':
-    resolution: {integrity: sha512-pQ6uy33l7tgt7c0dgGZFPtsWkRA1nGVqnOxg2/IpjVVhaU42WMQFI+Fyeld8bnI0vX3dLqoWdCh8ghLNZqtJcg==}
+  '@promptshield/sanitizer@1.0.1':
+    resolution: {integrity: sha512-StLF3crGDtLPUhz1HEGX3oSjcZpG3UwHY/09o0uukNnZ1diJrrIMtKH7gxGoZB1qeazyfKvgNk7Y9AYfJ0EI3g==}
 
-  '@promptshield/workspace@1.1.0':
-    resolution: {integrity: sha512-KkaZWEdUlqrvDhZX9UMHXWLp5SXzZiWpxKXMF/ZjJhoVm2SFrtX72E73htEJjbcs+lcQ9Iu4a6XS4wiZrRAt5w==}
+  '@promptshield/workspace@1.1.1':
+    resolution: {integrity: sha512-kbD8DYz+4JARF9XuSdjFquMlPynEE42gw3eP2Apenq1WaazcYHdfUVCtWTwHmtcvHCtFY9E28l2R3+0DFr2gZg==}
 
   '@rolldown/binding-android-arm64@1.0.0-rc.12':
     resolution: {integrity: sha512-pv1y2Fv0JybcykuiiD3qBOBdz6RteYojRFY1d+b95WVuzx211CRh+ytI/+9iVyWQ6koTh5dawe4S/yRfOFjgaA==}
@@ -2159,8 +2159,8 @@ packages:
   caniuse-lite@1.0.30001782:
     resolution: {integrity: sha512-dZcaJLJeDMh4rELYFw1tvSn1bhZWYFOt468FcbHHxx/Z/dFidd1I6ciyFdi3iwfQCyOjqo9upF6lGQYtMiJWxw==}
 
-  caniuse-lite@1.0.30001830:
-    resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
+  caniuse-lite@1.0.30001832:
+    resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -4932,33 +4932,33 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.5.6
     optional: true
 
-  '@promptshield/cli@1.2.0':
+  '@promptshield/cli@1.2.1':
     dependencies:
-      '@promptshield/core': 1.0.0
-      '@promptshield/ignore': 2.0.0
-      '@promptshield/sanitizer': 1.0.0
-      '@promptshield/workspace': 1.1.0
+      '@promptshield/core': 1.0.1
+      '@promptshield/ignore': 2.0.1
+      '@promptshield/sanitizer': 1.0.1
+      '@promptshield/workspace': 1.1.1
       '@turboforge/cli-kit': 1.0.2
     transitivePeerDependencies:
       - defu
       - jiti
       - yaml
 
-  '@promptshield/core@1.0.0': {}
+  '@promptshield/core@1.0.1': {}
 
-  '@promptshield/ignore@2.0.0':
+  '@promptshield/ignore@2.0.1':
     dependencies:
-      '@promptshield/core': 1.0.0
+      '@promptshield/core': 1.0.1
 
-  '@promptshield/sanitizer@1.0.0':
+  '@promptshield/sanitizer@1.0.1':
     dependencies:
-      '@promptshield/core': 1.0.0
+      '@promptshield/core': 1.0.1
 
-  '@promptshield/workspace@1.1.0':
+  '@promptshield/workspace@1.1.1':
     dependencies:
-      '@promptshield/core': 1.0.0
-      '@promptshield/ignore': 2.0.0
-      '@promptshield/sanitizer': 1.0.0
+      '@promptshield/core': 1.0.1
+      '@promptshield/ignore': 2.0.1
+      '@promptshield/sanitizer': 1.0.1
       fast-glob: 3.3.3
       ignore: 7.0.17
 
@@ -5501,7 +5501,7 @@ snapshots:
 
   caniuse-lite@1.0.30001782: {}
 
-  caniuse-lite@1.0.30001830:
+  caniuse-lite@1.0.30001832:
     optional: true
 
   ccount@2.0.1: {}
@@ -6854,7 +6854,7 @@ snapshots:
     dependencies:
       '@next/env': 15.5.3
       '@swc/helpers': 0.5.15
-      caniuse-lite: 1.0.30001830
+      caniuse-lite: 1.0.30001832
       postcss: 8.4.31
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
