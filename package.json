@@ -22,7 +22,7 @@
     "@repo/typescript-config": "workspace:*",
     "@types/node": "^25.9.13",
     "husky": "^9.1.7",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "turbo": "^2.11.14",
     "turborepo-template-upgrade": "^0.8.0"
   },
