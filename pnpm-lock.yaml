@@ -2712,8 +2712,8 @@ packages:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
     engines: {node: '>= 4'}
 
-  ignore@7.0.18:
-    resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
+  ignore@7.0.19:
+    resolution: {integrity: sha512-dCpERGuqnM2t8mqY1DeOi3McgAs3IgQvh/VR26Zlh6MAxw8xjhTt3P07W4jSxHltgraoTQ7cGosQpGmvB6by3A==}
     engines: {node: '>= 4'}
 
   immediate@3.0.6:
@@ -4960,7 +4960,7 @@ snapshots:
       '@promptshield/ignore': 2.0.1
       '@promptshield/sanitizer': 1.0.1
       fast-glob: 3.3.3
-      ignore: 7.0.18
+      ignore: 7.0.19
 
   '@rolldown/binding-android-arm64@1.0.0-rc.12':
     optional: true
@@ -6157,7 +6157,7 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.18: {}
+  ignore@7.0.19: {}
 
   immediate@3.0.6: {}
 
